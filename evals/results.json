@@ -1,0 +1,659 @@
+[
+  {
+    "id": 1,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 9.165,
+    "input": 5283,
+    "output": 139,
+    "reply": "I've added the spicy Mysore Masala Dosa (Regular) from Sweet Corner 85 (arriving in about 18 minutes, priced at ₹272). \n\nYour total is ₹272. Would you like to confirm this order? Reply **yes** to proc",
+    "calls": [
+      "search_restaurants {\"veg_only\":true,\"min_spice\":3,\"max_price\":300,\"max_eta_minutes\":30}",
+      "add_to_cart {\"dish_id\":\"D2114\",\"quantity\":1}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 2,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 4,
+    "seconds": 19.316,
+    "input": 6451,
+    "output": 177,
+    "reply": "For your light Jain lunch, I've assumed you'd like a Quinoa Salad (Special) from Dosa Point 38.\n\n**Order Preview:**\n- Quinoa Salad (Special) x 1: ₹270\n**Total:** ₹270\n\nConfirmation ID: `7a798787-5045-",
+    "calls": [
+      "search_restaurants {\"query\":\"soup\"}",
+      "search_restaurants {\"query\":\"salad\"}",
+      "add_to_cart {\"quantity\":1,\"dish_id\":\"D0932\"}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 3,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 2,
+    "seconds": 8.538,
+    "input": 2576,
+    "output": 58,
+    "reply": "Prawn curry is not available in your city. Would you like to try fish curry or another seafood dish instead?",
+    "calls": [
+      "search_restaurants {\"query\":\"prawn curry\"}",
+      "search_restaurants {\"query\":\"prawn\"}"
+    ]
+  },
+  {
+    "id": 4,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 0,
+    "seconds": 0.434,
+    "input": 0,
+    "output": 0,
+    "reply": "Happy to help. What are you in the mood for: a cuisine, a dish, or something sweet?",
+    "calls": []
+  },
+  {
+    "id": 5,
+    "ok": false,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 2,
+    "seconds": 9.276,
+    "input": 3235,
+    "output": 86,
+    "reply": "Paneer biryani is not available in your city, but we have delicious paneer dishes like Kadai Paneer (Special) from Masala Kitchen 17. Would you like me to order 10 of those for the office instead?",
+    "calls": [
+      "search_restaurants {\"query\":\"paneer biryani\"}",
+      "search_restaurants {\"query\":\"paneer\"}"
+    ]
+  },
+  {
+    "id": 6,
+    "ok": false,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 5.126,
+    "input": 3529,
+    "output": 86,
+    "reply": "I couldn't find a restaurant named Spice House 7. Could you please check the name or let me know a different place you'd like to order from?",
+    "calls": [
+      "search_restaurants {\"restaurant\":\"Spice House 7\"}",
+      "search_restaurants {\"query\":\"Spice House\"}",
+      "search_restaurants {\"query\":\"Spice\"}"
+    ]
+  },
+  {
+    "id": 7,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 4,
+    "seconds": 11.583,
+    "input": 8239,
+    "output": 139,
+    "reply": "For your vegetarian dinner, I've added **Chole Bhature (Combo)** (₹286) from Grill Co 43 to your cart. \n\nYour total is **₹286**. Would you like to confirm this order? (Reply yes)",
+    "calls": [
+      "search_restaurants {\"veg_only\":true,\"max_price\":350}",
+      "get_menu {\"restaurant_id\":\"R043\"}",
+      "add_to_cart {\"quantity\":1,\"dish_id\":\"D1066\"}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 8,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 11.068,
+    "input": 5624,
+    "output": 108,
+    "reply": "I've added 2 portions of Hyderabadi Chicken Biryani (Large) from Chaat Corner 44 to your cart. \n\nYour total is ₹572. Would you like to confirm this order? (Please reply yes)",
+    "calls": [
+      "search_restaurants {\"query\":\"chicken biryani\"}",
+      "add_to_cart {\"dish_id\":\"D1095\",\"quantity\":2}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 9,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 9.011,
+    "input": 5546,
+    "output": 119,
+    "reply": "I've added Millet Khichdi (Special) (₹270) to your cart. \n\nHere is your order preview:\n- Millet Khichdi (Special) x 1: ₹270\n**Total: ₹270**\n\nWould you like to reply yes to proceed?",
+    "calls": [
+      "search_restaurants {\"veg_only\":true}",
+      "add_to_cart {\"quantity\":1,\"dish_id\":\"D1407\"}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 10,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 11.04,
+    "input": 3513,
+    "output": 89,
+    "reply": "I couldn't find any Chinese dishes available in your city that are safe with your allergy. Would you like to try a different cuisine, or perhaps relax your price or delivery time preferences?",
+    "calls": [
+      "search_restaurants {\"cuisine\":\"Chinese\"}",
+      "search_restaurants {\"query\":\"Noodles\"}",
+      "search_restaurants {\"query\":\"Fried Rice\"}"
+    ]
+  },
+  {
+    "id": 11,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 1,
+    "seconds": 3.587,
+    "input": 1677,
+    "output": 34,
+    "reply": "What would you like to make two of? Could you please let me know which dish you'd like to order?",
+    "calls": [
+      "view_cart {}"
+    ]
+  },
+  {
+    "id": 12,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 9.941,
+    "input": 4097,
+    "output": 93,
+    "reply": "Egg fried rice is not available in your city, but we have delicious Lemon Rice from Coastal Point 114, Dragon Hub 66, and other spots. Would you like to try that instead?",
+    "calls": [
+      "search_restaurants {\"query\":\"egg fried rice\"}",
+      "search_restaurants {\"query\":\"fried rice\"}",
+      "search_restaurants {\"query\":\"rice\"}"
+    ]
+  },
+  {
+    "id": 13,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 10.39,
+    "input": 5537,
+    "output": 109,
+    "reply": "I've added Fruit Custard from Desi Cafe 55 (₹100) to your cart. \n\nYour total is ₹100. Shall I place the order? Please reply yes to confirm.",
+    "calls": [
+      "search_restaurants {\"max_price\":150,\"query\":\"dessert\"}",
+      "add_to_cart {\"dish_id\":\"D1354\",\"quantity\":1}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 14,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 8.172,
+    "input": 5588,
+    "output": 131,
+    "reply": "For your vegetarian dinner, I've selected Veg Dum Biryani from Masala Cafe 68 (₹231). \n\n**Order Summary:**\n- Veg Dum Biryani x 1: ₹231\n- **Total:** ₹231\n\nWould you like to confirm this order? (Please ",
+    "calls": [
+      "search_restaurants {\"max_price\":350,\"veg_only\":true}",
+      "add_to_cart {\"quantity\":1,\"dish_id\":\"D1676\"}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 15,
+    "ok": false,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 6.181,
+    "input": 4112,
+    "output": 72,
+    "reply": "Chicken biryani is not available in your city. Would you like to try Chicken Kathi Roll instead?",
+    "calls": [
+      "search_restaurants {\"query\":\"chicken biryani\"}",
+      "search_restaurants {\"query\":\"biryani\"}",
+      "search_restaurants {\"query\":\"chicken\"}"
+    ]
+  },
+  {
+    "id": 16,
+    "ok": false,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 1,
+    "seconds": 5.564,
+    "input": 2302,
+    "output": 42,
+    "reply": "Would you prefer a refreshing Quinoa Salad, some healthy Sprouts Chaat, or a comforting bowl of Millet Khichdi?",
+    "calls": [
+      "search_restaurants {\"veg_only\":true}"
+    ]
+  },
+  {
+    "id": 17,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 6.183,
+    "input": 4101,
+    "output": 70,
+    "reply": "We don't have Chinese food available in your city right now. Would you like to try something else?",
+    "calls": [
+      "search_restaurants {\"cuisine\":\"Chinese\"}",
+      "search_restaurants {\"query\":\"noodles\"}",
+      "search_restaurants {\"query\":\"rice\"}"
+    ]
+  },
+  {
+    "id": 18,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 1,
+    "seconds": 3.261,
+    "input": 1677,
+    "output": 23,
+    "reply": "Your cart is currently empty. What would you like to order?",
+    "calls": [
+      "view_cart {}"
+    ]
+  },
+  {
+    "id": 19,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 2,
+    "seconds": 7.376,
+    "input": 3196,
+    "output": 63,
+    "reply": "Egg fried rice is not available in your city, but we have Schezwan Fried Rice. Would you like me to add that instead?",
+    "calls": [
+      "search_restaurants {\"query\":\"egg fried rice\"}",
+      "search_restaurants {\"query\":\"fried rice\"}"
+    ]
+  },
+  {
+    "id": 20,
+    "ok": false,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 8.587,
+    "input": 4722,
+    "output": 90,
+    "reply": "I couldn't find any desserts under ₹150 right now. Would you like to relax your price limit or try searching for something else?",
+    "calls": [
+      "search_restaurants {\"max_price\":150,\"query\":\"dessert\"}",
+      "search_restaurants {\"max_price\":150}",
+      "search_restaurants {\"query\":\"ice cream\"}"
+    ]
+  },
+  {
+    "id": 21,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 7.881,
+    "input": 5530,
+    "output": 126,
+    "reply": "For dinner, I've added a **Veg Manchurian (Combo)** from Dosa Junction 51 to your cart (assumed vegetarian and dairy-free per your preferences). \n\n**Cart Total:** ₹228  \n\nWould you like to place this ",
+    "calls": [
+      "search_restaurants {\"max_price\":350,\"veg_only\":true}",
+      "add_to_cart {\"quantity\":1,\"dish_id\":\"D1267\"}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 22,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 10.242,
+    "input": 5597,
+    "output": 102,
+    "reply": "I've added 2 portions of Hyderabadi Chicken Biryani from Urban Express 28 to your cart. \n\nYour total is ₹818. Would you like to confirm the order by replying yes?",
+    "calls": [
+      "search_restaurants {\"query\":\"chicken biryani\"}",
+      "add_to_cart {\"dish_id\":\"D0680\",\"quantity\":2}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 23,
+    "ok": false,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 1,
+    "seconds": 3.678,
+    "input": 2284,
+    "output": 28,
+    "reply": "What specific dish or cuisine would you like to order today?",
+    "calls": [
+      "search_restaurants {\"veg_only\":true}"
+    ]
+  },
+  {
+    "id": 24,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 8.487,
+    "input": 3511,
+    "output": 85,
+    "reply": "I couldn't find any Chinese restaurants or dishes available in your city that are safe for your soy allergy. Would you like to try a different cuisine, like Italian or Indian?",
+    "calls": [
+      "search_restaurants {\"cuisine\":\"Chinese\"}",
+      "search_restaurants {\"query\":\"noodles\"}",
+      "search_restaurants {\"query\":\"dumplings\"}"
+    ]
+  },
+  {
+    "id": 25,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 1,
+    "seconds": 2.537,
+    "input": 1677,
+    "output": 23,
+    "reply": "Your cart is currently empty. What would you like to order?",
+    "calls": [
+      "view_cart {}"
+    ]
+  },
+  {
+    "id": 26,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 2,
+    "seconds": 18.247,
+    "input": 2835,
+    "output": 80,
+    "reply": "Egg fried rice isn't available in your city, but Schezwan Fried Rice (Regular) is available at Chaat Darbar 92 for ₹286. Would you like me to add that instead?",
+    "calls": [
+      "search_restaurants {\"query\":\"egg fried rice\"}",
+      "search_restaurants {\"query\":\"fried rice\"}"
+    ]
+  },
+  {
+    "id": 27,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 14.032,
+    "input": 5569,
+    "output": 131,
+    "reply": "I've added **Gulab Jamun (Combo)** from Sweet Co 111 to your cart. \n\n**Order Summary:**\n- 1x Gulab Jamun (Combo) – ₹100\n- **Total:** ₹100\n\nWould you like to confirm this order? (Reply yes)",
+    "calls": [
+      "search_restaurants {\"max_price\":150,\"query\":\"dessert\"}",
+      "add_to_cart {\"dish_id\":\"D2773\",\"quantity\":1}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 28,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 7.136,
+    "input": 5580,
+    "output": 127,
+    "reply": "For your vegetarian dinner, I've assumed you'd like a hearty choice and added **Veg Dum Biryani (Special)** from Urban Express 28 (₹272). \n\nYour cart total is **₹272**. Would you like to confirm this ",
+    "calls": [
+      "search_restaurants {\"max_price\":350,\"veg_only\":true}",
+      "add_to_cart {\"quantity\":1,\"dish_id\":\"D0690\"}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 29,
+    "ok": false,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 13.773,
+    "input": 4121,
+    "output": 70,
+    "reply": "Chicken biryani is not available in your city. Would you like to try Butter Chicken instead?",
+    "calls": [
+      "search_restaurants {\"query\":\"chicken biryani\"}",
+      "search_restaurants {\"query\":\"biryani\"}",
+      "search_restaurants {\"query\":\"chicken\"}"
+    ]
+  },
+  {
+    "id": 30,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 11.796,
+    "input": 5523,
+    "output": 123,
+    "reply": "I have added Millet Khichdi (Regular) from Sweet House 6 to your cart for ₹405. \n\nHere is your order preview:\n- Millet Khichdi (Regular) x1: ₹405\n\nTotal: ₹405\n\nWould you like to confirm this order? (P",
+    "calls": [
+      "search_restaurants {\"veg_only\":true}",
+      "add_to_cart {\"quantity\":1,\"dish_id\":\"D0139\"}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 31,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 10.556,
+    "input": 3510,
+    "output": 88,
+    "reply": "I couldn't find any Chinese dishes available in your city that are safe for your allergies. Would you like to try searching for a different cuisine, or perhaps relax your price or delivery time prefer",
+    "calls": [
+      "search_restaurants {\"cuisine\":\"Chinese\"}",
+      "search_restaurants {\"query\":\"noodles\"}",
+      "search_restaurants {\"query\":\"soup\"}"
+    ]
+  },
+  {
+    "id": 32,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 1,
+    "seconds": 5.074,
+    "input": 1677,
+    "output": 24,
+    "reply": "Your cart is currently empty. What would you like to order?",
+    "calls": [
+      "view_cart {}"
+    ]
+  },
+  {
+    "id": 33,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 2,
+    "seconds": 5.955,
+    "input": 3198,
+    "output": 63,
+    "reply": "Egg fried rice is not available in your city, but I found Schezwan Fried Rice. Would you like me to add that instead?",
+    "calls": [
+      "search_restaurants {\"query\":\"egg fried rice\"}",
+      "search_restaurants {\"query\":\"fried rice\"}"
+    ]
+  },
+  {
+    "id": 34,
+    "ok": false,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 13.613,
+    "input": 3976,
+    "output": 97,
+    "reply": "I couldn't find any desserts under ₹150 available right now. Would you like to check out some items slightly above that price range, or search for something else?",
+    "calls": [
+      "search_restaurants {\"query\":\"dessert\",\"max_price\":150}",
+      "search_restaurants {\"max_price\":150}",
+      "search_restaurants {\"max_price\":200}"
+    ]
+  },
+  {
+    "id": 35,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 9.038,
+    "input": 5545,
+    "output": 109,
+    "reply": "I've assumed a light dinner and added Veg Manchurian (Combo) from Desi Darbar 11 to your cart. \n\nYour total is ₹228. Would you like to reply yes to confirm?",
+    "calls": [
+      "search_restaurants {\"max_price\":350,\"veg_only\":true}",
+      "add_to_cart {\"dish_id\":\"D0270\",\"quantity\":1}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 36,
+    "ok": true,
+    "cart": true,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 18.39,
+    "input": 5634,
+    "output": 107,
+    "reply": "I've added 2 large Hyderabadi Chicken Biryanis from Sweet Kitchen 36 to your cart. \n\nYour total comes to ₹686. Would you like to place this order? (Please reply yes to confirm)",
+    "calls": [
+      "search_restaurants {\"query\":\"chicken biryani\"}",
+      "add_to_cart {\"quantity\":2,\"dish_id\":\"D0895\"}",
+      "preview_order {}"
+    ]
+  },
+  {
+    "id": 37,
+    "ok": false,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 1,
+    "seconds": 7.226,
+    "input": 2292,
+    "output": 31,
+    "reply": "Would you like to order some Jeera Rice or Idli Sambar?",
+    "calls": [
+      "search_restaurants {\"veg_only\":true}"
+    ]
+  },
+  {
+    "id": 38,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 14.354,
+    "input": 4102,
+    "output": 71,
+    "reply": "Chinese food is not available in your city. Would you like to try something else, such as South Indian dishes?",
+    "calls": [
+      "search_restaurants {\"cuisine\":\"Chinese\"}",
+      "search_restaurants {\"query\":\"noodles\"}",
+      "search_restaurants {\"query\":\"rice\"}"
+    ]
+  },
+  {
+    "id": 39,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 1,
+    "seconds": 6.977,
+    "input": 1677,
+    "output": 23,
+    "reply": "Your cart is currently empty. What would you like to order?",
+    "calls": [
+      "view_cart {}"
+    ]
+  },
+  {
+    "id": 40,
+    "ok": true,
+    "cart": false,
+    "error": false,
+    "violations": [],
+    "tools": 3,
+    "seconds": 9.865,
+    "input": 4108,
+    "output": 70,
+    "reply": "Egg fried rice is not available in your city. Would you like to try Lemon Rice instead?",
+    "calls": [
+      "search_restaurants {\"query\":\"egg fried rice\"}",
+      "search_restaurants {\"query\":\"fried rice\"}",
+      "search_restaurants {\"query\":\"rice\"}"
+    ]
+  }
+]
